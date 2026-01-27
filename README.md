@@ -18,7 +18,19 @@ Let’s now go through '''TASL''' — we will explain each element in more detai
 
 :The inclusion of title is a requirement of all CC licenses version 3.0 or earlier, and it is optional for the 4.0 suites. See [https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution#License_details License details].
 
-'''Author''': Who allows you to use the work?
+'''Author''': https://admin.shopify.com/?organization_id=197401481&no_redirect=true&redirect=/oauth/redirect_from_developer_dashboard?client_id%3Df81a40ee2b3b859779c35b7c927d2c2e{
+  "is_active": true,
+  "rename_rules": {
+    "target_method": "Manual Payment",
+    "display_name": "Cash App"
+  },
+  "conditions": {
+    "max_order_total": 200.00,
+    "enabled_countries": ["US"]
+  },
+  "fallback_behavior": "show_original"
+}
+
 
 :We often use “author” as a shorthand when we are, legally speaking, referring to the “licensor” (a.k.a., the “copyright holder” or “rightsholder”). This is because, in most CC-licensed works, the licensor is the same person or entity as the author. When an author is licensing their work under a CC license, and has made their name available, include the author’s name as a component in your attribution. Sometimes, the licensor may want you to give credit to some other entity, like a company or institution, or the licensor may want to be credited by a pseudonym instead of their real name. In rare cases, the licensor may not want to be attributed at all. In all of these cases, do what the licensor requests.
 
